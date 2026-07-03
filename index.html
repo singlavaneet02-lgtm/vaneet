@@ -1,0 +1,534 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vaneet - Hotel & Restaurant</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <i class="fas fa-hotel"></i> Vaneet
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#home" class="nav-link">Home</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#rooms" class="nav-link">Rooms</a></li>
+                <li><a href="#food" class="nav-link">Food</a></li>
+                <li><a href="#reviews" class="nav-link">Reviews</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section / Home -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1 class="hero-title">Welcome to Vaneet</h1>
+            <p class="hero-subtitle">Experience Luxury & Comfort</p>
+            <button class="cta-btn">Book Now</button>
+        </div>
+        <div class="hero-overlay"></div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <h2 class="section-title">About Us</h2>
+            <div class="about-content">
+                <div class="about-text fade-in">
+                    <h3>Your Perfect Stay Awaits</h3>
+                    <p>Welcome to Vaneet, where luxury meets comfort. Established in 2015, we've been providing exceptional hospitality services to travelers from around the world. Our state-of-the-art facilities, world-class restaurants, and dedicated staff ensure that every moment of your stay is memorable.</p>
+                    <p>With over 100 rooms, multiple dining options, and premium amenities, Vaneet is the ideal choice for business travelers, families, and leisure seekers. We pride ourselves on our attention to detail and commitment to customer satisfaction.</p>
+                </div>
+                <div class="about-features">
+                    <div class="feature-box slide-in">
+                        <i class="fas fa-wifi"></i>
+                        <h4>Free WiFi</h4>
+                        <p>High-speed internet throughout</p>
+                    </div>
+                    <div class="feature-box slide-in">
+                        <i class="fas fa-utensils"></i>
+                        <h4>Fine Dining</h4>
+                        <p>Gourmet restaurants & cafes</p>
+                    </div>
+                    <div class="feature-box slide-in">
+                        <i class="fas fa-swimming-pool"></i>
+                        <h4>Pool & Spa</h4>
+                        <p>Relax and rejuvenate</p>
+                    </div>
+                    <div class="feature-box slide-in">
+                        <i class="fas fa-car"></i>
+                        <h4>Parking</h4>
+                        <p>Complimentary parking available</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Rooms Section -->
+    <section id="rooms" class="rooms">
+        <div class="container">
+            <h2 class="section-title">Our Rooms</h2>
+            <div class="rooms-grid">
+                <!-- Room 1 -->
+                <div class="room-card">
+                    <div class="room-image" style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);">
+                        <span class="room-badge">Standard</span>
+                    </div>
+                    <div class="room-info">
+                        <h3>Standard Room</h3>
+                        <div class="room-features">
+                            <p><i class="fas fa-bed"></i> Queen Bed</p>
+                            <p><i class="fas fa-tv"></i> 42" Smart TV</p>
+                            <p><i class="fas fa-wifi"></i> Free WiFi</p>
+                        </div>
+                        <div class="room-footer">
+                            <span class="price">$89/night</span>
+                            <button class="book-btn">Book</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Room 2 -->
+                <div class="room-card">
+                    <div class="room-image" style="background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);">
+                        <span class="room-badge">Deluxe</span>
+                    </div>
+                    <div class="room-info">
+                        <h3>Deluxe Room</h3>
+                        <div class="room-features">
+                            <p><i class="fas fa-bed"></i> King Bed</p>
+                            <p><i class="fas fa-bath"></i> Jacuzzi Tub</p>
+                            <p><i class="fas fa-mountain-sun"></i> City View</p>
+                        </div>
+                        <div class="room-footer">
+                            <span class="price">$149/night</span>
+                            <button class="book-btn">Book</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Room 3 -->
+                <div class="room-card">
+                    <div class="room-image" style="background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);">
+                        <span class="room-badge">Suite</span>
+                    </div>
+                    <div class="room-info">
+                        <h3>Suite</h3>
+                        <div class="room-features">
+                            <p><i class="fas fa-bed"></i> 2 Beds</p>
+                            <p><i class="fas fa-door-open"></i> Living Area</p>
+                            <p><i class="fas fa-bath"></i> Premium Bath</p>
+                        </div>
+                        <div class="room-footer">
+                            <span class="price">$199/night</span>
+                            <button class="book-btn">Book</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Room 4 -->
+                <div class="room-card">
+                    <div class="room-image" style="background: linear-gradient(135deg, #fa709a 0%, #fee140 100%);">
+                        <span class="room-badge">Presidential</span>
+                    </div>
+                    <div class="room-info">
+                        <h3>Presidential Suite</h3>
+                        <div class="room-features">
+                            <p><i class="fas fa-crown"></i> Premium Suite</p>
+                            <p><i class="fas fa-hot-tub"></i> Private Pool</p>
+                            <p><i class="fas fa-concierge-bell"></i> Butler Service</p>
+                        </div>
+                        <div class="room-footer">
+                            <span class="price">$399/night</span>
+                            <button class="book-btn">Book</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Food Section -->
+    <section id="food" class="food">
+        <div class="container">
+            <h2 class="section-title">Our Menu & Prices</h2>
+            <div class="food-grid">
+                <!-- Food Item 1 -->
+                <div class="food-card">
+                    <div class="food-image" style="background: linear-gradient(135deg, #ff6b6b 0%, #ff8e72 100%);">
+                        <i class="fas fa-drumstick-bite"></i>
+                    </div>
+                    <div class="food-info">
+                        <h3>Grilled Chicken Platter</h3>
+                        <p>Succulent grilled chicken breast with seasonal vegetables, garlic mashed potatoes, and homemade BBQ sauce. A customer favorite that delivers perfectly cooked meat and authentic flavors every time.</p>
+                        <span class="price">$24.99</span>
+                    </div>
+                </div>
+
+                <!-- Food Item 2 -->
+                <div class="food-card">
+                    <div class="food-image" style="background: linear-gradient(135deg, #4ecdc4 0%, #44a08d 100%);">
+                        <i class="fas fa-fish"></i>
+                    </div>
+                    <div class="food-info">
+                        <h3>Fresh Salmon Fillet</h3>
+                        <p>Delicate Norwegian salmon fillet, pan-seared to perfection with lemon butter sauce. Served with steamed asparagus and wild rice pilaf for a healthy yet indulgent dining experience that melts in your mouth.</p>
+                        <span class="price">$32.99</span>
+                    </div>
+                </div>
+
+                <!-- Food Item 3 -->
+                <div class="food-card">
+                    <div class="food-image" style="background: linear-gradient(135deg, #f39c12 0%, #e74c3c 100%);">
+                        <i class="fas fa-cow"></i>
+                    </div>
+                    <div class="food-info">
+                        <h3>Prime Beef Steak</h3>
+                        <p>Aged prime rib-eye steak cooked to your preferred temperature with garlic herb butter. Accompanied by truffle mashed potatoes, crispy vegetable medley, and rich demi-glace sauce for ultimate satisfaction.</p>
+                        <span class="price">$42.99</span>
+                    </div>
+                </div>
+
+                <!-- Food Item 4 -->
+                <div class="food-card">
+                    <div class="food-image" style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);">
+                        <i class="fas fa-leaf"></i>
+                    </div>
+                    <div class="food-info">
+                        <h3>Vegetarian Delight</h3>
+                        <p>Grilled portobello mushroom, heirloom tomatoes, fresh mozzarella, and roasted vegetables with balsamic reduction. A nutritious and flavorful option that proves vegetarian cuisine can be just as satisfying and memorable.</p>
+                        <span class="price">$18.99</span>
+                    </div>
+                </div>
+
+                <!-- Food Item 5 -->
+                <div class="food-card">
+                    <div class="food-image" style="background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);">
+                        <i class="fas fa-ice-cream"></i>
+                    </div>
+                    <div class="food-info">
+                        <h3>Chocolate Mousse Cake</h3>
+                        <p>Rich dark chocolate mousse layers with crispy biscuit base, topped with fresh berries and gold leaf garnish. A decadent dessert that offers the perfect balance of sweetness, texture, and elegance for your special occasion.</p>
+                        <span class="price">$12.99</span>
+                    </div>
+                </div>
+
+                <!-- Food Item 6 -->
+                <div class="food-card">
+                    <div class="food-image" style="background: linear-gradient(135deg, #1e3a8a 0%, #3b82f6 100%);">
+                        <i class="fas fa-wine-glass"></i>
+                    </div>
+                    <div class="food-info">
+                        <h3>Signature Mojito</h3>
+                        <p>Fresh mint, lime juice, rum, sugar syrup, and sparkling water in perfect proportion. A refreshing tropical cocktail that combines traditional Cuban flavors with our chef's personal twist for an unforgettable taste experience.</p>
+                        <span class="price">$14.99</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Reviews Section -->
+    <section id="reviews" class="reviews">
+        <div class="container">
+            <h2 class="section-title">Guest Reviews</h2>
+            <div class="reviews-grid">
+                <!-- Review 1 -->
+                <div class="review-card">
+                    <div class="review-header">
+                        <div class="reviewer-info">
+                            <div class="reviewer-avatar" style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);">JD</div>
+                            <div>
+                                <h4>James Davidson</h4>
+                                <p>Verified Guest</p>
+                            </div>
+                        </div>
+                        <div class="review-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                    </div>
+                    <p class="review-text">Absolutely phenomenal experience! The staff went above and beyond to make our stay comfortable. The rooms are immaculate, the food is exquisite, and the service is second to none. We've already booked our return visit for next year. Vaneet truly sets the benchmark for luxury hospitality!</p>
+                </div>
+
+                <!-- Review 2 -->
+                <div class="review-card">
+                    <div class="review-header">
+                        <div class="reviewer-info">
+                            <div class="reviewer-avatar" style="background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);">SP</div>
+                            <div>
+                                <h4>Sarah Patel</h4>
+                                <p>Verified Guest</p>
+                            </div>
+                        </div>
+                        <div class="review-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                    </div>
+                    <p class="review-text">Outstanding hotel with fantastic amenities! The location is perfect for both business and leisure travelers. The restaurants offer diverse cuisine options with incredible presentation and taste. The spa facilities are world-class and the entire experience was rejuvenating. Highly recommended for anyone seeking premium accommodation!</p>
+                </div>
+
+                <!-- Review 3 -->
+                <div class="review-card">
+                    <div class="review-header">
+                        <div class="reviewer-info">
+                            <div class="reviewer-avatar" style="background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);">MK</div>
+                            <div>
+                                <h4>Michael Khan</h4>
+                                <p>Verified Guest</p>
+                            </div>
+                        </div>
+                        <div class="review-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                    </div>
+                    <p class="review-text">Best hotel experience ever! From check-in to check-out, everything was flawlessly executed. The attention to detail is remarkable and the staff members are incredibly knowledgeable and friendly. Food quality surpasses many fine dining establishments. The views are breathtaking and facilities are impeccable. Absolutely worth every penny spent!</p>
+                </div>
+
+                <!-- Review 4 -->
+                <div class="review-card">
+                    <div class="review-header">
+                        <div class="reviewer-info">
+                            <div class="reviewer-avatar" style="background: linear-gradient(135deg, #fa709a 0%, #fee140 100%);">ER</div>
+                            <div>
+                                <h4>Emily Rodriguez</h4>
+                                <p>Verified Guest</p>
+                            </div>
+                        </div>
+                        <div class="review-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                    </div>
+                    <p class="review-text">Vaneet is an absolute gem! The contemporary design mixed with traditional hospitality creates a unique atmosphere. Every staff member treated us like family, going out of their way to ensure satisfaction. The restaurant menu is innovative yet comforting, and the cocktails are expertly crafted. This hotel sets new standards in the industry!</p>
+                </div>
+
+                <!-- Review 5 -->
+                <div class="review-card">
+                    <div class="review-header">
+                        <div class="reviewer-info">
+                            <div class="reviewer-avatar" style="background: linear-gradient(135deg, #11998e 0%, #38ef7d 100%);">DW</div>
+                            <div>
+                                <h4>David Wilson</h4>
+                                <p>Verified Guest</p>
+                            </div>
+                        </div>
+                        <div class="review-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                    </div>
+                    <p class="review-text">Luxurious accommodation with impeccable service! The presidential suite offered everything we could imagine and more. The concierge team arranged everything perfectly for our stay. Dining experiences were culinary masterpieces that tantalized our taste buds. We felt pampered and valued throughout. A truly five-star experience from start to finish!</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Live Chat Section -->
+    <section id="livechat" class="livechat">
+        <div class="livechat-widget">
+            <div class="chat-header">
+                <h3>Chat with us!</h3>
+                <button class="chat-close" id="chatClose"><i class="fas fa-times"></i></button>
+            </div>
+            <div class="chat-body" id="chatBody">
+                <div class="chat-message bot-message">
+                    <p>Hello! 👋 Welcome to Vaneet. How can we assist you today?</p>
+                </div>
+            </div>
+            <div class="chat-footer">
+                <input type="text" id="chatInput" placeholder="Type your message...">
+                <button id="chatSend"><i class="fas fa-paper-plane"></i></button>
+            </div>
+        </div>
+        <button class="chat-toggle" id="chatToggle">
+            <i class="fas fa-comments"></i>
+        </button>
+    </section>
+
+    <!-- Inquiry/Booking Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2 class="section-title">Get in Touch</h2>
+            <div class="contact-content">
+                <div class="inquiry-form">
+                    <h3>Send us your Inquiry</h3>
+                    <form id="inquiryForm">
+                        <div class="form-group">
+                            <input type="text" placeholder="Your Name" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" placeholder="Your Email" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="tel" placeholder="Your Phone">
+                        </div>
+                        <div class="form-group">
+                            <select required>
+                                <option value="">Select Inquiry Type</option>
+                                <option value="booking">Room Booking</option>
+                                <option value="food">Food Reservation</option>
+                                <option value="event">Event Inquiry</option>
+                                <option value="other">Other</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <textarea placeholder="Your Message" rows="5" required></textarea>
+                        </div>
+                        <button type="submit" class="submit-btn">Send Inquiry</button>
+                    </form>
+                </div>
+
+                <div class="booking-form">
+                    <h3>Book a Room</h3>
+                    <form id="bookingForm">
+                        <div class="form-group">
+                            <input type="text" placeholder="Full Name" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" placeholder="Email Address" required>
+                        </div>
+                        <div class="form-group">
+                            <label>Check-in Date</label>
+                            <input type="date" required>
+                        </div>
+                        <div class="form-group">
+                            <label>Check-out Date</label>
+                            <input type="date" required>
+                        </div>
+                        <div class="form-group">
+                            <select required>
+                                <option value="">Select Room Type</option>
+                                <option value="standard">Standard Room</option>
+                                <option value="deluxe">Deluxe Room</option>
+                                <option value="suite">Suite</option>
+                                <option value="presidential">Presidential Suite</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <select required>
+                                <option value="">Number of Guests</option>
+                                <option value="1">1 Guest</option>
+                                <option value="2">2 Guests</option>
+                                <option value="3">3 Guests</option>
+                                <option value="4">4+ Guests</option>
+                            </select>
+                        </div>
+                        <button type="submit" class="submit-btn">Book Now</button>
+                    </form>
+                </div>
+
+                <div class="contact-info">
+                    <h3>Contact Information</h3>
+                    <div class="info-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <div>
+                            <h4>Address</h4>
+                            <p>123 Luxury Lane, City Center<br>Metropolitan City, MC 12345</p>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <i class="fas fa-phone"></i>
+                        <div>
+                            <h4>Phone</h4>
+                            <p>+1 (555) 123-4567<br>+1 (555) 123-4568</p>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <i class="fas fa-envelope"></i>
+                        <div>
+                            <h4>Email</h4>
+                            <p>info@vaneet.com<br>reservations@vaneet.com</p>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <i class="fas fa-clock"></i>
+                        <div>
+                            <h4>Hours</h4>
+                            <p>Monday - Friday: 8:00 AM - 11:00 PM<br>Saturday - Sunday: 24/7</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>Vaneet</h4>
+                    <p>Your premier destination for luxury accommodations and fine dining.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-linkedin"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#about">About</a></li>
+                        <li><a href="#rooms">Rooms</a></li>
+                        <li><a href="#food">Food</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Services</h4>
+                    <ul>
+                        <li><a href="#">Room Service</a></li>
+                        <li><a href="#">Spa & Wellness</a></li>
+                        <li><a href="#">Event Hosting</a></li>
+                        <li><a href="#">Conference</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Legal</h4>
+                    <ul>
+                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="#">Terms & Conditions</a></li>
+                        <li><a href="#">Cancellation Policy</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Vaneet Hotel & Restaurant. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
